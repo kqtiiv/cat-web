@@ -1,0 +1,177 @@
+@import url("https://fonts.googleapis.com/css2?family=Yuji+Boku&display=swap");
+
+* {
+  font-family: "Yuji Boku", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 5% 10%;
+}
+
+.header {
+  width: full;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.title {
+  /* display: flex; */
+  text-align: center;
+  font-size: 5rem;
+}
+
+.desc {
+  text-align: center;
+}
+
+.cat_container {
+  display: flex;
+  justify-content: center;
+  width: full;
+}
+
+.cat-1 {
+  display: flex;
+}
+
+.head {
+  background: black;
+  width: 114px;
+  height: 100px;
+  border-radius: 140% 140% 190% 190%;
+  animation: sleep 4s ease-out infinite;
+  z-index: 10;
+}
+
+.ears {
+  & > div:nth-child(1),
+  & > div:nth-child(2) {
+    background: black;
+    height: 30px;
+    width: 20px;
+    border-radius: 0px 50px 40px 40px;
+    transform: rotate(5deg) translate(20px, -20px);
+  }
+  & > div:nth-child(2) {
+    transform: rotate(5deg) translate(80px, -50px);
+  }
+}
+
+.legs {
+  background: black;
+}
+
+.eyes {
+  & > div:nth-child(1),
+  & > div:nth-child(2) {
+    background: white;
+    height: 5px;
+    width: 30px;
+    border-radius: 10%;
+  }
+
+  & > div:nth-child(2) {
+    transform: translateX(50px);
+  }
+}
+
+.nose {
+  background: white;
+  height: 5px;
+  width: 5px;
+  border-radius: 10% 10% 100% 100%;
+  transform: translate(30px, 5px);
+}
+
+.body {
+  background: black;
+  width: 120px;
+  height: 200px;
+  border-radius: 50% 50% 30% 30%;
+  transform: translate(-100px, 60px);
+}
+
+.tail {
+  width: 85px;
+  height: 120px;
+  position: absolute;
+  left: 80px;
+  top: 74%;
+  border-radius: 200px;
+  box-shadow: inset -7px 10px 0px black;
+  transform: rotate(-10deg);
+
+  &:after {
+    content: "";
+    position: absolute;
+    width: 124px;
+    height: 94px;
+    border-radius: 0 0 264px 218px;
+    top: 57%;
+    box-shadow: inset 7px 0px black;
+    transform: rotate(360deg) translate(78px, 0px);
+  }
+}
+
+.sleep {
+  > div {
+    opacity: 0;
+    font-size: 2rem;
+    transition: all 1s ease-out;
+    position: absolute;
+  }
+  > div:nth-child(1) {
+    animation: zzz 10s 3s ease-in-out infinite;
+  }
+  > div:nth-child(2) {
+    animation: zzz 10s 6s ease-in-out infinite;
+  }
+  > div:nth-child(3) {
+    animation: zzz 10s 9s ease-in-out infinite;
+  }
+  > div:nth-child(4) {
+    animation: zzz 10s 2s ease-in-out infinite;
+  }
+  > div:nth-child(5) {
+    animation: zzz 10s 4s ease-in-out infinite;
+  }
+  > div:nth-child(6) {
+    animation: zzz 10s 6s ease-in-out infinite;
+  }
+}
+
+@keyframes zzz {
+  0% {
+    transform: translate(-100px, 5px);
+    opacity: 100%;
+  }
+  100% {
+    transform: translate(80vw, -100px);
+    opacity: 0%;
+  }
+}
+
+@keyframes sleep {
+  0% {
+    transform: translateY(10px);
+  }
+  50% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(10px);
+  }
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 200px;
+}
